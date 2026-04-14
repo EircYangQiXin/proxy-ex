@@ -1,0 +1,11 @@
+node_modules
+dist
+.output
+.wxt
+coverage
+*.log
+*.exe
+*.dll
+*.test
+apps/companion/bin
+apps/companion/.tmp

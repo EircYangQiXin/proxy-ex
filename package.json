@@ -1,0 +1,14 @@
+{
+  "name": "proxy-ex",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.11.0",
+  "scripts": {
+    "build": "corepack pnpm build:contracts && corepack pnpm build:chrome && corepack pnpm build:firefox",
+    "build:contracts": "corepack pnpm --filter @proxy-ex/contracts build",
+    "build:chrome": "corepack pnpm --filter @proxy-ex/extension build:chrome",
+    "build:firefox": "corepack pnpm --filter @proxy-ex/extension build:firefox",
+    "dev:extension": "corepack pnpm --filter @proxy-ex/extension dev",
+    "typecheck": "corepack pnpm --filter @proxy-ex/contracts typecheck && corepack pnpm --filter @proxy-ex/extension typecheck"
+  }
+}
